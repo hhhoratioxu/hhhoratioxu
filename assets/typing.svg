@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 46" width="620" height="46" role="img" aria-labelledby="title">
+<title id="title">Network engineering, security and connectivity, Apple platforms and automation</title>
+<style>
+text { fill: #0969da; }
+@media (prefers-color-scheme: dark) { text { fill: #79c0ff; } }
+.static { display: none; }
+@media (prefers-reduced-motion: reduce) { .animated { display: none; } .static { display: inline; } }
+</style>
+<defs>
+<clipPath id="type0"><rect x="186.5" y="0" width="247" height="46"><animate attributeName="width" dur="12s" keyTimes="0;0.10417;0.333333;1" values="0;247;247;247" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="type1"><rect x="160.5" y="0" width="299" height="46"><animate attributeName="width" dur="12s" keyTimes="0;0.333333;0.4375;0.666667;1" values="0;0;299;299;299" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="type2"><rect x="128" y="0" width="364" height="46"><animate attributeName="width" dur="12s" keyTimes="0;0.666667;0.770833;1" values="0;0;364;364" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="500">
+<g class="animated">
+<g opacity="1"><animate attributeName="opacity" dur="12s" calcMode="discrete" keyTimes="0;0.333333;1" values="1;0;0" repeatCount="indefinite"/><text x="310" y="29" text-anchor="middle" textLength="247" lengthAdjust="spacingAndGlyphs" clip-path="url(#type0)">Network Engineering</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="12s" calcMode="discrete" keyTimes="0;0.333333;0.666667;1" values="0;1;0;0" repeatCount="indefinite"/><text x="310" y="29" text-anchor="middle" textLength="299" lengthAdjust="spacingAndGlyphs" clip-path="url(#type1)">Security &amp; Connectivity</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="12s" calcMode="discrete" keyTimes="0;0.666667;1" values="0;1;1" repeatCount="indefinite"/><text x="310" y="29" text-anchor="middle" textLength="364" lengthAdjust="spacingAndGlyphs" clip-path="url(#type2)">Apple Platforms &amp; Automation</text></g>
+</g>
+<text class="static" x="310" y="29" text-anchor="middle">Network Engineering</text>
+</g>
+</svg>
